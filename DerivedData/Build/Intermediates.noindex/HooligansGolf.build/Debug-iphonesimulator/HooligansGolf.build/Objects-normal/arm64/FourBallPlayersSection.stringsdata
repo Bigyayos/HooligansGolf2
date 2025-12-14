@@ -1,0 +1,32 @@
+{
+  "source": "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Main/FourBallPlayersSection.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%@ / %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "Selecciona un tee",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 113
+        }
+      },
+      {
+        "comment": "",
+        "key": "HCE:",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 134
+        }
+      }
+    ]
+  },
+  "version": 1
+}

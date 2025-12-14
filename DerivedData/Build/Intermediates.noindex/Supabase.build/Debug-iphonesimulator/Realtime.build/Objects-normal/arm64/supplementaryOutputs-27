@@ -1,0 +1,18 @@
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/supabase-swift/Sources/Realtime/Deprecated/Push.swift":
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Push.o"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Push.d"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Push.swiftconstvalues"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Push.swiftdeps"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Push.dia"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/supabase-swift/Sources/Realtime/Deprecated/Presence.swift":
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Presence.swiftdeps"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Presence.d"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Presence.swiftconstvalues"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Presence.o"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Presence.dia"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/supabase-swift/Sources/Realtime/Deprecated/RealtimeChannel.swift":
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/RealtimeChannel.d"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/RealtimeChannel.swiftconstvalues"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/RealtimeChannel.swiftdeps"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/RealtimeChannel.dia"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/RealtimeChannel.o"

@@ -1,0 +1,18 @@
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/supabase-swift/Sources/Realtime/Deprecated/Deprecated.swift":
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Deprecated.swiftconstvalues"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Deprecated.swiftdeps"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Deprecated.d"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Deprecated.dia"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/Deprecated.o"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/supabase-swift/Sources/Realtime/Deprecated/HeartbeatTimer.swift":
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/HeartbeatTimer.swiftconstvalues"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/HeartbeatTimer.o"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/HeartbeatTimer.swiftdeps"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/HeartbeatTimer.dia"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/HeartbeatTimer.d"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/supabase-swift/Sources/Realtime/Deprecated/PhoenixTransport.swift":
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/PhoenixTransport.dia"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/PhoenixTransport.o"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/PhoenixTransport.swiftconstvalues"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/PhoenixTransport.d"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/Supabase.build/Debug-iphonesimulator/Realtime.build/Objects-normal/arm64/PhoenixTransport.swiftdeps"

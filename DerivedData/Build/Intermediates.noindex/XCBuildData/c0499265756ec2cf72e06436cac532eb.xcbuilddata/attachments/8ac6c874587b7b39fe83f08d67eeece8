@@ -1,0 +1,718 @@
+{
+  "" : {
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolf-master.dia",
+    "emit-module-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolf-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolf-master-emit-module.dia",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolf-master.swiftdeps"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ContentView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/HooligansGolfApp.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolfApp.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolfApp.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolfApp.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolfApp.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolfApp.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolfApp.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolfApp.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HooligansGolfApp~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/APIError.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/AppUser.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppUser.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppUser.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppUser.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppUser.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppUser.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppUser.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppUser.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppUser~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/CodableExtensions.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CodableExtensions.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CodableExtensions.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CodableExtensions.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CodableExtensions.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CodableExtensions.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CodableExtensions.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CodableExtensions.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CodableExtensions~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/FourballMatch.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballMatch.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballMatch.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballMatch.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballMatch.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballMatch.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballMatch.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballMatch.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballMatch~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/FoursomeMatch.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomeMatch.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomeMatch.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomeMatch.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomeMatch.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomeMatch.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomeMatch.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomeMatch.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomeMatch~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/GameTypes.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameTypes.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameTypes.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameTypes.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameTypes.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameTypes.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameTypes.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameTypes.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameTypes~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/GolfCourse.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourse.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourse.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourse.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourse.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourse.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourse.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourse.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourse~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/GreensomeMatch.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeMatch.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeMatch.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeMatch.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeMatch.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeMatch.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeMatch.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeMatch.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeMatch~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/HandicapCalculator.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HandicapCalculator.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HandicapCalculator.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HandicapCalculator.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HandicapCalculator.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HandicapCalculator.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HandicapCalculator.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HandicapCalculator.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HandicapCalculator~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/IdentifiableError.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IdentifiableError.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IdentifiableError.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IdentifiableError.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IdentifiableError.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IdentifiableError.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IdentifiableError.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IdentifiableError.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IdentifiableError~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/IndividualMatch.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualMatch.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualMatch.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualMatch.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualMatch.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualMatch.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualMatch.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualMatch.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualMatch~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/QuickMatch.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatch.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatch.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatch.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatch.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatch.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatch.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatch.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatch~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/ScrambleMatch.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScrambleMatch.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScrambleMatch.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScrambleMatch.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScrambleMatch.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScrambleMatch.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScrambleMatch.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScrambleMatch.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScrambleMatch~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/Tournament.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Tournament.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Tournament.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Tournament.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Tournament.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Tournament.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Tournament.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Tournament.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Tournament~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/AppEnvironment.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppEnvironment.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppEnvironment.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppEnvironment.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppEnvironment.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppEnvironment.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppEnvironment.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppEnvironment.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AppEnvironment~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/CacheService.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CacheService.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CacheService.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CacheService.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CacheService.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CacheService.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CacheService.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CacheService.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CacheService~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/Config.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Config.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Config.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Config.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Config.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Config.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Config.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Config.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Config~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/DatabaseMigration.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/DatabaseMigration.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/DatabaseMigration.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/DatabaseMigration.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/DatabaseMigration.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/DatabaseMigration.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/DatabaseMigration.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/DatabaseMigration.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/DatabaseMigration~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/LiveScoringService.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringService.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringService.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringService.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringService.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringService.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringService.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringService.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringService~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/NotificationService.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/NotificationService.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/NotificationService.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/NotificationService.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/NotificationService.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/NotificationService.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/NotificationService.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/NotificationService.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/NotificationService~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/ScoringService.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoringService.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoringService.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoringService.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoringService.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoringService.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoringService.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoringService.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoringService~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/SupabaseService.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseService.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseService.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseService.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseService.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseService.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseService.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseService.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseService~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/SupabaseTypes.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseTypes.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseTypes.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseTypes.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseTypes.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseTypes.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseTypes.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseTypes.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SupabaseTypes~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Utils/Constants.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ViewModels/AuthViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ViewModels/GameConfigurationViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameConfigurationViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameConfigurationViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameConfigurationViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameConfigurationViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameConfigurationViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameConfigurationViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameConfigurationViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GameConfigurationViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ViewModels/GolfCourseViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourseViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourseViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourseViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourseViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourseViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourseViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourseViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCourseViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ViewModels/MatchViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ViewModels/QuickMatchViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ViewModels/SecurityViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SecurityViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SecurityViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SecurityViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SecurityViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SecurityViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SecurityViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SecurityViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SecurityViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ViewModels/SettingsViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ViewModels/TournamentViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Auth/AuthView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/AuthView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/CreateMatchView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CreateMatchView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CreateMatchView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CreateMatchView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CreateMatchView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CreateMatchView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CreateMatchView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CreateMatchView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/CreateMatchView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/GolfCourses/GolfCoursesView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCoursesView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCoursesView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCoursesView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCoursesView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCoursesView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCoursesView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCoursesView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GolfCoursesView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Main/FourBallPlayersSection.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourBallPlayersSection.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourBallPlayersSection.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourBallPlayersSection.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourBallPlayersSection.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourBallPlayersSection.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourBallPlayersSection.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourBallPlayersSection.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourBallPlayersSection~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Main/HomeView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Main/MainTabView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MainTabView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MainTabView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MainTabView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MainTabView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MainTabView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MainTabView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MainTabView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MainTabView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/MatchesView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchesView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchesView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchesView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchesView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchesView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchesView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchesView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchesView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Profile/EditProfileView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/EditProfileView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/EditProfileView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/EditProfileView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/EditProfileView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/EditProfileView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/EditProfileView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/EditProfileView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/EditProfileView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Profile/PlayerStatsView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerStatsView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerStatsView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerStatsView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerStatsView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerStatsView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerStatsView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerStatsView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerStatsView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Profile/ProfileView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Profile/ProfileViewModel.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/ColorHelpers.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ColorHelpers.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ColorHelpers.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ColorHelpers.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ColorHelpers.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ColorHelpers.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ColorHelpers.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ColorHelpers.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ColorHelpers~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/FourballPairView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballPairView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballPairView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballPairView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballPairView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballPairView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballPairView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballPairView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FourballPairView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/FoursomePairView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomePairView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomePairView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomePairView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomePairView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomePairView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomePairView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomePairView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/FoursomePairView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/GreensomeChapmanPair.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeChapmanPair.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeChapmanPair.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeChapmanPair.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeChapmanPair.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeChapmanPair.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeChapmanPair.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeChapmanPair.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomeChapmanPair~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/GreensomePair.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomePair.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomePair.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomePair.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomePair.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomePair.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomePair.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomePair.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/GreensomePair~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/HoleInfoBox.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HoleInfoBox.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HoleInfoBox.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HoleInfoBox.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HoleInfoBox.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HoleInfoBox.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HoleInfoBox.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HoleInfoBox.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HoleInfoBox~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/IndividualPlayerView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualPlayerView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualPlayerView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualPlayerView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualPlayerView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualPlayerView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualPlayerView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualPlayerView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/IndividualPlayerView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/PairScoringCard.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PairScoringCard.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PairScoringCard.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PairScoringCard.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PairScoringCard.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PairScoringCard.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PairScoringCard.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PairScoringCard.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PairScoringCard~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/PlayerScoreRowMockup.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerScoreRowMockup.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerScoreRowMockup.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerScoreRowMockup.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerScoreRowMockup.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerScoreRowMockup.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerScoreRowMockup.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerScoreRowMockup.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/PlayerScoreRowMockup~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/ScoreInputView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoreInputView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoreInputView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoreInputView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoreInputView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoreInputView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoreInputView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoreInputView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScoreInputView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/Components/ScramblePair.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScramblePair.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScramblePair.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScramblePair.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScramblePair.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScramblePair.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScramblePair.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScramblePair.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScramblePair~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/LiveScoringFourballView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFourballView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFourballView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFourballView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFourballView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFourballView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFourballView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFourballView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFourballView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/LiveScoringFoursomeView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFoursomeView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFoursomeView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFoursomeView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFoursomeView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFoursomeView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFoursomeView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFoursomeView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringFoursomeView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/LiveScoringGreensomeChapmanView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeChapmanView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeChapmanView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeChapmanView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeChapmanView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeChapmanView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeChapmanView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeChapmanView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeChapmanView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/LiveScoringGreensomeView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringGreensomeView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/LiveScoringIndividualView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringIndividualView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringIndividualView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringIndividualView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringIndividualView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringIndividualView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringIndividualView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringIndividualView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringIndividualView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/LiveScoringScrambleView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringScrambleView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringScrambleView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringScrambleView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringScrambleView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringScrambleView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringScrambleView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringScrambleView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringScrambleView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/LiveScoringView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/MatchSpectatorView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/QuickMatchDetailView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchDetailView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchDetailView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchDetailView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchDetailView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchDetailView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchDetailView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchDetailView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchDetailView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/QuickMatchesView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchesView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchesView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchesView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchesView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchesView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchesView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchesView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/QuickMatchesView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Settings/SettingsView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Tournaments/ScorecardView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScorecardView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScorecardView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScorecardView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScorecardView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScorecardView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScorecardView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScorecardView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ScorecardView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Tournaments/TournamentDetailView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentDetailView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentDetailView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentDetailView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentDetailView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentDetailView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentDetailView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentDetailView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentDetailView~partial.swiftmodule"
+  },
+  "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Tournaments/TournamentsView.swift" : {
+    "const-values" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentsView.swiftconstvalues",
+    "dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentsView.d",
+    "diagnostics" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentsView.dia",
+    "index-unit-output-path" : "/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentsView.o",
+    "llvm-bc" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentsView.bc",
+    "object" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentsView.o",
+    "swift-dependencies" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentsView.swiftdeps",
+    "swiftmodule" : "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/TournamentsView~partial.swiftmodule"
+  }
+}

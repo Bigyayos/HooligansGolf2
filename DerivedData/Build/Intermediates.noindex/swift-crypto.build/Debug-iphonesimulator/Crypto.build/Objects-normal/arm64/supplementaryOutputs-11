@@ -1,0 +1,36 @@
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/swift-crypto/Sources/Crypto/Util/BoringSSL/CryptoKitErrors_boring.swift":
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/CryptoKitErrors_boring.o"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/CryptoKitErrors_boring.d"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/CryptoKitErrors_boring.swiftdeps"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/CryptoKitErrors_boring.dia"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/CryptoKitErrors_boring.swiftconstvalues"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/swift-crypto/Sources/Crypto/Util/BoringSSL/RNG_boring.swift":
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/RNG_boring.swiftconstvalues"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/RNG_boring.swiftdeps"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/RNG_boring.d"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/RNG_boring.o"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/RNG_boring.dia"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/swift-crypto/Sources/Crypto/Signatures/Signature.swift":
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Signature.swiftdeps"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Signature.dia"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Signature.swiftconstvalues"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Signature.o"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Signature.d"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/swift-crypto/Sources/Crypto/Signatures/Ed25519.swift":
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Ed25519.swiftdeps"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Ed25519.dia"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Ed25519.d"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Ed25519.swiftconstvalues"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/Ed25519.o"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/swift-crypto/Sources/Crypto/Signatures/BoringSSL/EdDSA_boring.swift":
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/EdDSA_boring.d"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/EdDSA_boring.o"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/EdDSA_boring.swiftconstvalues"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/EdDSA_boring.swiftdeps"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/EdDSA_boring.dia"
+"/Users/pabloramos/Desktop/HooligansGolf/DerivedData/SourcePackages/checkouts/swift-crypto/Sources/Crypto/Signatures/ECDSA.swift":
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/ECDSA.o"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/ECDSA.swiftdeps"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/ECDSA.d"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/ECDSA.dia"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/Crypto.build/Objects-normal/arm64/ECDSA.swiftconstvalues"

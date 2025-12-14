@@ -1,0 +1,48 @@
+{
+  "source": "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Auth/AuthView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Modo",
+        "location": {
+          "startingColumn": 65,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Iniciar Sesión",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Registrarse",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Iniciar Sesión",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "Registrarse",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 83
+        }
+      }
+    ]
+  },
+  "version": 1
+}

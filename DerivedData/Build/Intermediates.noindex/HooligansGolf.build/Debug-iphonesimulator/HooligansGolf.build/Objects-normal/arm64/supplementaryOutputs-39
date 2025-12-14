@@ -1,0 +1,36 @@
+"/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Models/APIError.swift":
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.swiftconstvalues"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.o"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.dia"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.swiftdeps"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/APIError.d"
+"/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Profile/ProfileViewModel.swift":
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.d"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.dia"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.swiftconstvalues"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.o"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/ProfileViewModel.swiftdeps"
+"/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/MatchSpectatorView.swift":
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.dia"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.swiftdeps"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.swiftconstvalues"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.o"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/MatchSpectatorView.d"
+"/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/QuickMatches/LiveScoringView.swift":
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.swiftdeps"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.dia"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.swiftconstvalues"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.d"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/LiveScoringView.o"
+"/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Utils/Constants.swift":
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.o"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.swiftdeps"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.d"
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.dia"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/Constants.swiftconstvalues"
+"/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/Main/HomeView.swift":
+  diagnostics: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.dia"
+  object: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.o"
+  dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.d"
+  const-values: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.swiftconstvalues"
+  swift-dependencies: "/Users/pabloramos/Desktop/HooligansGolf/DerivedData/Build/Intermediates.noindex/HooligansGolf.build/Debug-iphonesimulator/HooligansGolf.build/Objects-normal/arm64/HomeView.swiftdeps"

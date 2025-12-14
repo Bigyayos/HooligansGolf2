@@ -1,0 +1,64 @@
+{
+  "source": "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Views/MatchesView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Partidos",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Buscar partidos...",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Partido individual",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "Partido Fourball",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 173
+        }
+      },
+      {
+        "comment": "",
+        "key": "Partido Foursome",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 215
+        }
+      },
+      {
+        "comment": "",
+        "key": "Partido Greensome",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 257
+        }
+      },
+      {
+        "comment": "",
+        "key": "Partido Scramble",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 299
+        }
+      }
+    ]
+  },
+  "version": 1
+}

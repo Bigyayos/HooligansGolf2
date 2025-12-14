@@ -1,0 +1,120 @@
+{
+  "source": "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/Services/CacheService.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Estadísticas de Caché",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 438
+        }
+      },
+      {
+        "comment": "",
+        "key": "Estadísticas de Caché",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 391
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uso de Memoria",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 412
+        }
+      },
+      {
+        "comment": "",
+        "key": "Acciones",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 426
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tasa de Aciertos",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 393
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld%%",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 395
+        }
+      },
+      {
+        "comment": "",
+        "key": "Total de Peticiones",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 400
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 402
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aciertos de Caché",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 406
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 408
+        }
+      },
+      {
+        "comment": "",
+        "key": "Memoria",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 414
+        }
+      },
+      {
+        "comment": "",
+        "key": "Disco",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 420
+        }
+      },
+      {
+        "comment": "",
+        "key": "Limpiar Caché",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 427
+        }
+      },
+      {
+        "comment": "",
+        "key": "Limpiar Expirados",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 432
+        }
+      }
+    ]
+  },
+  "version": 1
+}

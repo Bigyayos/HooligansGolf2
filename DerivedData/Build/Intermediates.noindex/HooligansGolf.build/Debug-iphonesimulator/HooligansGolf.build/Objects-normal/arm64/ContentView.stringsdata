@@ -1,0 +1,32 @@
+{
+  "source": "/Users/pabloramos/Desktop/HooligansGolf/HooligansGolf/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Tu compañero perfecto para el golf",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Comenzar",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Saber más",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 77
+        }
+      }
+    ]
+  },
+  "version": 1
+}
